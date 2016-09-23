@@ -4,7 +4,7 @@ OpenAM 13.0.0を日本語化するファイル(properties、xml、json)と、ビ
 
 ### スクリーンショット
 
-![Policy Editor](wiki/images/PolicyEditor.png)
+![XUI](wiki/images/XUI-13.0-ja.png)
 
 ### トラブルシューティング
 
@@ -36,52 +36,5 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 
 過去のプロパティファイルの書式を継承して、以下のルールを適用しています。
 
-* 日本語メッセージ内に英語がある場合は、前後に半角スペースを入れる
-
-　例)  持続Cookie認証の認証レベル → 持続 Cookie 認証の認証レベル
-
-* ただし、「、」や「。」の後の英語の前には、半角スペースを入れない
-
-　例) … を検証します。 STS クライアントは、 OpenAM の → … を検証します。STS クライアントは、OpenAM の
-
-* 既存の訳と統一すること(※リスト作成中)
-
-　例) ユーザ → ユーザー
-
-|原文の英語|訂正が必要な訳|訂正後の訳|
-----|----|----
-|user|ユーザ|ユーザー|
-|server|サーバ|サーバー|
-|header|ヘッダ|ヘッダー|
-|footer|フッタ|フッター|
-|security|セキュリティ|セキュリティー|
-|identity|アイデンティティ|アイデンティティー|
-|filter|フィルター|フィルタ|
-|party|パーティ|パーティー|
-|handler|ハンドラー|ハンドラ|
-|factory|ファクトリー|ファクトリ|
-|directory|ディレクトリー|ディレクトリ|
-|provider|プロバイダー|プロバイダ|
-|parameter|パラメーター|パラメータ|
-|proxy|プロキシー|プロキシ|
-|property|プロパティ|プロパティー|
-|primary/secondary|プライマリー/セカンダリー|プライマリ/セカンダリ|
-|entry|エントリー|エントリ|
-|fail over|フェールオーバー|フェイルオーバー|
-|connection|コネクション|表明|
-|assertion|アサーション|表明|
-|federation|フェデレーション|連携|
-|request|リクエスト|要求|
-|response|レスポンス|応答|
-|privilege|特権、権利|権限|
-|principal|プリンシパル|主体|
-|entitlement|エンタイトルメント|資格|
-|credential|クレデンシャル|資格情報|
-|deployment|展開、デプロイ|配備|
-|space|スペース|空白|
-|for example|例えば|たとえば|
-||全て|すべて|
-||下さい|ください|
-||（）(全角小かっこ)|()(半角小かっこ)|
-
-※「連携」を「フェデレーション」に訂正するなどのように、どこかのバージョンで一斉に見直しをかけるかもしれません(抽象的な「連携」よりも「フェデレーション」を用いる方が適切と思われるため)。
+詳細は以下を参照下さい。
+https://github.com/k-tamura/openam1300-japanese-properties/wiki/Home
