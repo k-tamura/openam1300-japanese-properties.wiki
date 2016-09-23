@@ -36,5 +36,5 @@ Common Development and Distribution License (CDDL) v1.0 に従う範囲であれ
 
 過去のプロパティファイルの書式を継承して、以下のルールを適用しています。
 
-詳細は以下を参照下さい。
-https://github.com/k-tamura/openam1300-japanese-properties/wiki/Home
+詳細は以下を参照下さい。  
+[OpenAM 12.0.0の日本語プロパティのWikiページ](https://github.com/k-tamura/openam1300-japanese-properties/wiki/Home)
